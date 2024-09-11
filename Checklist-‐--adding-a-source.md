@@ -8,3 +8,5 @@
 
 ## Sources with primers
 * Prevent primers used in the source from being deleted in `PrimerList.jsx` > `getUsedPrimerIds`.
+* Implement the `shiftSource` functionality in `cloning_utils.js`.
+
